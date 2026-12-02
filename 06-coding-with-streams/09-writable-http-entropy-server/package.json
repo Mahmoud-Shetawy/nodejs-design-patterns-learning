@@ -1,0 +1,21 @@
+{
+  "name": "09-writable-http-entropy-server",
+  "version": "1.0.0",
+  "description": "Write generated data to an HTTP response Writable stream.",
+  "main": "entropy-server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node entropy-server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "chance": "^1.1.4"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=22"
+  },
+  "engineStrict": true
+}
