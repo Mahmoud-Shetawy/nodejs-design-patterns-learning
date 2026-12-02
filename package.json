@@ -1,0 +1,50 @@
+{
+  "name": "nodejs-design-patterns-learning",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal learning and engineering work through Node.js Design Patterns, Third Edition.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "eslint scripts/*.mjs scripts/lib/*.mjs scripts/test/*.mjs",
+    "test:scripts": "node --test scripts/test/*.test.mjs",
+    "chapters": "node scripts/list-chapters.mjs",
+    "create:chapter": "node scripts/create-chapter.mjs",
+    "create:lesson": "node scripts/create-lesson.mjs",
+    "scaffold:chapter": "node scripts/scaffold-chapter.mjs",
+    "add:experiment": "node scripts/add-experiment.mjs",
+    "validate:lesson": "node scripts/validate-lesson.mjs",
+    "validate:chapter": "node scripts/validate-chapter.mjs",
+    "validate:all": "node scripts/validate-all.mjs",
+    "update:progress": "node scripts/update-progress.mjs"
+  },
+  "keywords": [
+    "Node.js",
+    "Design Patterns",
+    "learning"
+  ],
+  "devDependencies": {
+    "babel-eslint": "^10.1.0",
+    "eslint": "^6.8.0",
+    "eslint-config-standard": "^14.1.1",
+    "eslint-plugin-import": "^2.20.2",
+    "eslint-plugin-node": "^11.1.0",
+    "eslint-plugin-promise": "^4.2.1",
+    "eslint-plugin-standard": "^4.0.1",
+    "husky": "^4.2.3",
+    "lint-staged": "^10.0.10"
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "lint-staged"
+    }
+  },
+  "lint-staged": {
+    "*.js": [
+      "eslint --fix",
+      "git add"
+    ]
+  },
+  "dependencies": {}
+}

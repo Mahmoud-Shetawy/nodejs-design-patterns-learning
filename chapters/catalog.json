@@ -1,0 +1,81 @@
+[
+  {
+    "number": 1,
+    "title": null,
+    "slug": "nodejs-platform",
+    "source": "unavailable",
+    "note": "The original source repository has no Chapter 1 directory. Confirm its Third Edition title and example inventory before adding lessons."
+  },
+  {
+    "number": 2,
+    "title": "The Module System",
+    "slug": "the-module-system",
+    "source": "available"
+  },
+  {
+    "number": 3,
+    "title": "Callbacks and Events",
+    "slug": "callbacks-and-events",
+    "source": "available"
+  },
+  {
+    "number": 4,
+    "title": "Asynchronous Control Flow Patterns with Callbacks",
+    "slug": "asynchronous-control-flow-patterns-with-callbacks",
+    "source": "available"
+  },
+  {
+    "number": 5,
+    "title": "Asynchronous Control Flow Patterns with Promises and Async/Await",
+    "slug": "asynchronous-control-flow-patterns-with-promises-and-async-await",
+    "source": "available"
+  },
+  {
+    "number": 6,
+    "title": "Coding with Streams",
+    "slug": "coding-with-streams",
+    "source": "available"
+  },
+  {
+    "number": 7,
+    "title": "Creational Design Patterns",
+    "slug": "creational-design-patterns",
+    "source": "available"
+  },
+  {
+    "number": 8,
+    "title": "Structural Design Patterns",
+    "slug": "structural-design-patterns",
+    "source": "available"
+  },
+  {
+    "number": 9,
+    "title": "Behavioral Design Patterns",
+    "slug": "behavioral-design-patterns",
+    "source": "available"
+  },
+  {
+    "number": 10,
+    "title": "Universal JavaScript",
+    "slug": "universal-javascript",
+    "source": "available"
+  },
+  {
+    "number": 11,
+    "title": "Advanced Recipes",
+    "slug": "advanced-recipes",
+    "source": "available"
+  },
+  {
+    "number": 12,
+    "title": "Scalability and Architectural Patterns",
+    "slug": "scalability-and-architectural-patterns",
+    "source": "available"
+  },
+  {
+    "number": 13,
+    "title": "Messaging and Integration Patterns",
+    "slug": "messaging-and-integration-patterns",
+    "source": "available"
+  }
+]
